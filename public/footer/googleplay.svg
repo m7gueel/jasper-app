@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 37" fill="none">
+  <rect width="112" height="37" rx="6" fill="#fff" fill-opacity="0.08"/>
+  <path d="M18 8.5v20l12-10-12-10z" fill="#48d9d3"/>
+  <text x="36" y="15" fill="#fff" font-size="7" font-family="Arial,sans-serif">DISPONÍVEL NO</text>
+  <text x="36" y="27" fill="#fff" font-size="11" font-weight="700" font-family="Arial,sans-serif">Google Play</text>
+</svg>
